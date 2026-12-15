@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+face_landmarker.task
+landmarks.npz
+data/
+*.onnx
+*.onnx.data

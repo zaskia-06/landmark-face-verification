@@ -1,0 +1,8 @@
+numpy
+scipy
+scikit-learn
+opencv-python
+mediapipe>=0.10.14
+torch
+onnx
+onnxruntime
