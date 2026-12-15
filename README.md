@@ -74,5 +74,5 @@ Latensi tidak mencakup ekstraksi landmark MediaPipe.
 - Hasil bergantung pada versi pustaka dan perangkat keras; angka latensi bervariasi antar-pengukuran.
 
 ## Lisensi dan sitasi
-- Lisensi kode: **[isi, misalnya MIT]**
-- Sitasi: **[isi setelah naskah terbit atau DOI Zenodo tersedia]**
+- Lisensi kode: MIT (lihat berkas `LICENSE`).
+- Sitasi: akan ditambahkan setelah naskah terbit.
